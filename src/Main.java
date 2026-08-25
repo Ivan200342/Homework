@@ -14,13 +14,13 @@ public static void weRecommendInstallingTheApplication (int operatingSystemYear,
     if (operatingSystem == 0 && operatingSystemYear > 2015) {
         System.out.println("Установите версию приложения для iOS по ссылке");
     }
-    else if (operatingSystem == 0 && operatingSystemYear <= 2015){
+    else if (operatingSystem == 0 && operatingSystemYear <= 2015) {
         System.out.println("Установите облегченную версию приложения для iOS по ссылке");
     }
-    else if (operatingSystem == 1 && operatingSystemYear > 2015){
+    else if (operatingSystem == 1 && operatingSystemYear > 2015) {
         System.out.println("Установите версию приложения для Android по ссылке");
     }
-    else if (operatingSystem == 1 && operatingSystemYear <= 2015){
+    else if (operatingSystem == 1 && operatingSystemYear <= 2015) {
         System.out.println("Установите облегченную версию приложения для Android по ссылке");
     }
 }
