@@ -24,7 +24,7 @@ public static void weRecommendInstallingTheApplication (int operatingSystemYear,
         System.out.println("Установите облегченную версию приложения для Android по ссылке");
     }
 }
-public static void deliverTheCard (int deliveryDistance) {
+public static void calculateDeliveryDays (int deliveryDistance) {
     int deliveryDays = 1;
     if (deliveryDistance <= 20) {
         System.out.println("Доставка занимает " + deliveryDays + " день");
@@ -52,6 +52,6 @@ public static void deliverTheCard (int deliveryDistance) {
     weRecommendInstallingTheApplication(currentYear, operatingSystem);
         System.out.println("Задание N 3");
     int deliveryDistance = 20;
-    deliverTheCard(deliveryDistance);
+    calculateDeliveryDays(deliveryDistance);
     }
 }
