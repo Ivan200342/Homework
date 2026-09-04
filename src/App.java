@@ -7,7 +7,11 @@ public class App {
         Author warAndPeaceI= new Author("Николай", "Толстой");
         Author quietDonI = new Author("Михаил", "Шолохов");
         Author igonKingI = new Author("Морис", "Дрюон");
+        System.out.println("warAndPeace.getYearOfPublication() = " + warAndPeace.getYearOfPublication());
         warAndPeace.setYearOfPublication(1865);
+        System.out.println("warAndPeace.getYearOfPublication() = " + warAndPeace.getYearOfPublication());
+
+
     }
 }
 

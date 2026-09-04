@@ -13,6 +13,9 @@ public String getBookTitle(){
 public String getAuthor(){
     return this.author;
 }
+public int getYearOfPublication(){
+    return this.yearOfPublication;
+}
 public void setYearOfPublication( int yearOfPublication){
     this.yearOfPublication = yearOfPublication;
 }
