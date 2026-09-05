@@ -1,8 +1,9 @@
 public class Book {
     private String bookTitle;
-    private String author;
+    private Author author;
     private int yearOfPublication;
-public Book (String bookTitle, String author, int yearOfPublication){
+
+public Book (String bookTitle, Author author, int yearOfPublication){
     this.bookTitle = bookTitle;
     this.author = author;
     this.yearOfPublication = yearOfPublication;
@@ -10,7 +11,7 @@ public Book (String bookTitle, String author, int yearOfPublication){
 public String getBookTitle(){
     return this.bookTitle;
 }
-public String getAuthor(){
+public Author getAuthor(){
     return this.author;
 }
 public int getYearOfPublication(){
