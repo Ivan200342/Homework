@@ -1,4 +1,5 @@
 import java.util.Arrays;
+import java.util.Objects;
 
 public class Order {
     String customer;
@@ -17,6 +18,6 @@ public class Order {
             return false;
         }
         Order order = (Order) o;
-        return customer == order.customer && Arrays.equals(basket,order.basket);
+        return Objects.equals(customer, order.customer) && Arrays.equals(basket,order.basket);
     }
 }
